@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (never commit real secrets)
+.env
+
+# Databases (generated locally via create_tables.py)
+*.db
+instance/
+
+# IDE
+.idea/
+.vscode/
