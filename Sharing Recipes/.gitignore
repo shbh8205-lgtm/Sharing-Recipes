@@ -18,3 +18,7 @@ instance/
 # IDE
 .idea/
 .vscode/
+
+# Uploaded/generated images
+pictures/
+static/pictures/
